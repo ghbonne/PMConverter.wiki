@@ -1,0 +1,3 @@
+Adding a new type of parser to our application is not hard, but can require some time (since writing a parser is cumbersome). Only the `to_project_object` and `from_project_object` should be implemented. The from_project_object method will write to a file (with the extension of the parser you want to add), the to_project_object will return a project_object.
+
+We implemented type checking (error is raised if parameter is wrong datatype) for every type of object in our application, that way, we are sure that when new converters are added, the objects will remain consistent.
