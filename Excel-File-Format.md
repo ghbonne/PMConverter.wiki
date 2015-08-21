@@ -29,21 +29,10 @@ In case of the _basic_ format, this WBS is not available, so PMConverter builds 
 * The _Agenda_ sheet contains a list of all hours in a day, where you can indicate with "Yes" or "No" if an hour corresponds with a working interval. The order and definition of working hour intervals can't be changed. In the exact same way you identify working days.  
 Holidays can be added by appending dates in whatever order you like to the "Holidays" list.
 
-## The excel file MUST comply to one of the following formats:
-
-* ### Basic
-[Basic Version](https://github.com/ghbonne/PMConverter/blob/master/PMConverter/administration/1_Project%20data%20input%20sheet.xlsx)
-
-* ### Extended
-[Extended Version](https://github.com/ghbonne/PMConverter/blob/master/PMConverter/administration/2_Project%20data%20input%20sheet_extended.xlsx)
-
-
+## The excel file MUST comply the following format:
+[Excel Skeleton File](https://github.com/ghbonne/PMConverter/blob/master/PMConverter/administration/1_Project%20data%20input%20sheet.xlsx)
 
 ## For more information about these formats:
-* ### Basic
-[Basic Version](https://github.com/ghbonne/PMConverter/blob/master/PMConverter/administration/1_Guideline%20for%20project%20data%20input.docx)
-
-* ### Extended
-[Extended Version](https://github.com/ghbonne/PMConverter/blob/master/PMConverter/administration/2_Project%20data%20input%20sheet_extended.xlsx)
+[Format Manual](https://github.com/ghbonne/PMConverter/blob/master/PMConverter/administration/1_Guideline%20for%20project%20data%20input.docx)
 
 **NOTE: Since there was no other choice than writing static code, it is very important that these formats are followed!**
