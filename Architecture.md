@@ -1,3 +1,5 @@
+**Note:** This page is not fully up to date anymore with the latest code.
+
 ## Class Diagram
 
 ![PMConverter Class Diagram](https://github.com/ghbonne/PMConverter/raw/master/PMConverter/architecture/klassen.jpg)
