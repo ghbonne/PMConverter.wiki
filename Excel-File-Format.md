@@ -29,6 +29,10 @@ However, the column is indicated as additional input. So you can leave it totall
 * The _Agenda_ sheet contains a list of all hours in a day, where you can indicate with "Yes" or "No" if an hour corresponds with a working interval. The order and definition of working hour intervals can't be changed. In the exact same way you identify working days.  
 Holidays can be added by appending dates in whatever order you like to the "Holidays" list.
 
+* In the baseline schedule the _baseline end date_ is an alternative input for the _baseline duration_. This means that when you leave the _baseline duration_ field open, PMConverter will try to use the corresponding _baseline end date_ to determine the _baseline duration_. In exactly the same way the _activity cost/hour_ is an alternative input for the _activity variable cost_.
+
+* PMConverter only works with times rounded to the hour. So any minutes added to a timestamp will be rounded to the nearest hour.
+
 ## The excel file MUST comply the following format:
 [Excel Reference input File](https://github.com/ghbonne/PMConverter/blob/master/PMConverter/administration/1_Project%20data%20input%20sheet.xlsx)
 
