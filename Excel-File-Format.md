@@ -31,7 +31,6 @@ Holidays can be added by appending dates in whatever order you like to the "Holi
 
 * In the baseline schedule the _baseline end date_ is an alternative input for the _baseline duration_. This means that when you leave the _baseline duration_ field open, PMConverter will try to use the corresponding _baseline end date_ to determine the _baseline duration_. In exactly the same way the _activity cost/hour_ is an alternative input for the _activity variable cost_.
 
-* PMConverter only works with times rounded to the hour. So any minutes added to a timestamp will be rounded to the nearest hour.
 
 ## The excel file MUST comply the following format:
 [Excel Reference input File](https://github.com/ghbonne/PMConverter/blob/master/PMConverter/administration/1_Project%20data%20input%20sheet.xlsx)
