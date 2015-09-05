@@ -1,4 +1,4 @@
-#[Visit our website](ghbonne.github.io/PMConverter)
+#[Visit our website](https://ghbonne.github.io/PMConverter)
 
 In the context of a course on Project Management at Ghent University, we decided to develop a converter for project management tools (e.g. ProTrack). 
 
