@@ -33,9 +33,9 @@ Holidays can be added by appending dates in whatever order you like to the "Holi
 
 
 ## The excel file MUST comply the following format:
-[Excel Reference input File](https://github.com/ghbonne/PMConverter/blob/master/PMConverter/administration/Project%20data%20input%20sheet.xlsx)
+[Excel Reference input File](https://github.com/ghbonne/PMConverter/blob/master/PMConverter/administration/Project%20data%20input%20sheet.xlsx?raw=true)
 
 ## For more information about this format:
-[Format Manual](https://github.com/ghbonne/PMConverter/blob/master/PMConverter/administration/Guideline%20for%20project%20data%20input.pdf)
+[Format Manual](https://github.com/ghbonne/PMConverter/blob/master/PMConverter/administration/Guideline%20for%20project%20data%20input.pdf?raw=true)
 
 **NOTE: Since there was no other choice than writing static code, it is very important that these formats are followed!**
