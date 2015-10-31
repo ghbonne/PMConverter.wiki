@@ -1,10 +1,10 @@
 ## Reference Excel file formats
 To be able to successfully convert Excel files with PMConverter you need to comply with a fixed format.
 For this we received the reference file listed below from our project leader.  
-In general, PMConverter complies with thisformat and only reads the data fields indicated as input.
+In general, PMConverter complies with this format and only reads the data fields indicated as input.
 However, some extra guidelines were created during the development of the tool. The most important ones are listed in the section below.  
 
-Note: Some alterations were made in these Excel files in order to illustrate some concepts in the accompanying  Guideline file. This means that some derived fields are not up-to-date.
+
 
 ### Additional guidelines for PMConverter
 * Naming of the Excel tabs.  
@@ -12,7 +12,7 @@ Each of the tabs containing one of the following strings is identified as an inp
 "Baseline Schedule": sheet containing the baseline schedule  
 "Resources": sheet containing a table of all resources in the project  
 "Risk Analysis": sheet containing a risk profile for each activity  
-"TP": a tracking period sheet. The order and exact name of TP tabs does not matter. 
+"TP": a tracking period sheet. The order and exact name of TP tabs does not matter.  
 "Agenda": a sheet defining the agenda of the project.
 
 * In the baseline schedule, risk analysis and tracking period tabs, the top line in the table corresponds with a project summary. PMConverter extracts from this line the project name and requires that this line has an ID equal to 0.
