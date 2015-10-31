@@ -1,5 +1,5 @@
 ## Running the executable
-To run PMConverter out-of-the-box, unzip the released [PMConverter.zip](https://github.com/ghbonne/PMConverter/blob/master/PMConverter/Executables/PMConverter.zip) and run _PMConverter.exe_.
+To run PMConverter out-of-the-box, unzip the released [PMConverter.zip](https://github.com/ghbonne/PMConverter/blob/master/PMConverter/Executables/PMConverter.zip?raw=true) and run _PMConverter.exe_.
 
 ## Running the source code
 
