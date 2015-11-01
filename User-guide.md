@@ -1,1 +1,1 @@
-You can find a userguid on our [website](http://ghbonne.github.io/PMConverter/#showcase).
+You can find the userguide on our [website](http://ghbonne.github.io/PMConverter/#showcase).
