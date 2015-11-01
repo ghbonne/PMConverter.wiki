@@ -3,7 +3,7 @@
 In the context of a course on Project Management at Ghent University, we decided to develop a converter for project management tools (e.g. ProTrack). 
 
 ## What is PMConverter?
-PMConverter is a tool which can convert file formats in the context of project management. For now we support 2 file types, ProTrack files (.p2x) and MS Excel files (.xlsx). So a user can convert his ProTrack files to an Excel file and vice versa. In addition we added the possibility to add automatically generated graphs of the data (only for conversion to Excel).
+PMConverter is an easy, straightforward tool to convert file formats in the context of project management. For now we support two file types: ProTrack files (.p2x) and MS Excel files (.xlsx). So users can convert their ProTrack files to Excel files and vice versa.  In addition we have added the possibility to add automatically generated graphs of the data (only for conversion to Excel).
 
 ## How to use it?
 The PMconverter application can be downloaded and used for free by following the steps in the [installation guide](Windows Installation Guide). Read our [user guide](User-guide) to know how our tool works.  
